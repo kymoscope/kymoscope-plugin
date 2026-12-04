@@ -3,9 +3,21 @@
   "displayName": "Kymoscope",
   "version": "0.3.18",
   "description": "Your AI assistant connects your machines' and systems' data to Kymoscope, tests it and keeps the collector running.",
-  "author": { "name": "Kymoscope", "email": "soporte@kymoscope.com", "url": "https://kymoscope.com" },
+  "author": {
+    "name": "Kymoscope",
+    "email": "soporte@kymoscope.com",
+    "url": "https://kymoscope.com"
+  },
   "homepage": "https://kymoscope.com/mcp",
   "repository": "https://github.com/kymoscope/kymoscope-plugin",
   "license": "MIT",
-  "keywords": ["telemetry", "opc-ua", "modbus", "mqtt", "industrial", "data", "streaming"]
+  "keywords": [
+    "telemetry",
+    "opc-ua",
+    "modbus",
+    "mqtt",
+    "industrial",
+    "data",
+    "streaming"
+  ]
 }
