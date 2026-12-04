@@ -2,7 +2,7 @@
   "mcpServers": {
     "kymoscope": {
       "command": "uvx",
-      "args": ["--no-config", "--python", "3.12", "kymoscope-mcp==0.3.18"]
+      "args": ["--no-config", "--python", "3.12", "kymoscope-mcp==0.3.19"]
     }
   }
 }
